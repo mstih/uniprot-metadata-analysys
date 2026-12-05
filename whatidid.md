@@ -6,8 +6,8 @@
 - [X] Fix Keyword count vs Annotation score table with violin plot ✅
 
 ### 1. December
-- [ ] Try overlying the proteins per year and annotation scores per year.
-- [ ] Check if Length by Kingdom group makes sense
-- [ ] Add more correlation comparison
-- [ ] Add more text explaining each plot
-- 
+- [X] New way of grouping per Kingdom since the current one is not reliable. ✅
+- [X] Try overlying the proteins per year and annotation scores per year. ✅
+- [ ] Check if Length by Kingdom group makes sense.
+- [ ] Add more correlation comparison.
+- [ ] Add more text explaining each plot.
