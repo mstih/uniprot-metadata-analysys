@@ -6,7 +6,7 @@ Exploratory analysis of **UniProtKB reviewed (Swiss-Prot) protein metadata**:
 - how the dataset changed over time.
 
 ## Context
-Created for **Mass Data in Bioinformatics** class, part of a Data Science Master's study at University of Primorska - [Faculty of Mathematics, Natural Sciences and Information Technologies](https://famnit.upr.si/en).
+Created for **Big Data in Bioinformatics** class, part of a Data Science Master's study at University of Primorska - [Faculty of Mathematics, Natural Sciences and Information Technologies](https://famnit.upr.si/en).
 
 ## Repository content
 | File | Description |
